@@ -1,5 +1,7 @@
 # Land Use/Land Cover Map of Ife Central, Osun State
 
+![Land Use/Land Cover Map of Ife Central](Ife_Central_LULC_Map_2026.png)
+
 ## Data
 - Sentinel-2 Level-2A (surface reflectance) imagery, accessed through the ArcGIS Living Atlas.
    Scene date: 23-24 January 2026 (dry season).
