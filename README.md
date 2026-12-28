@@ -2,6 +2,8 @@
 
 ![Land Use/Land Cover Map of Ife Central](Ife_Central_LULC_Map_2026.png)
 
+
+
 ## Data
 - Sentinel-2 Level-2A (surface reflectance) imagery, accessed through the ArcGIS Living Atlas.
    Scene date: 23-24 January 2026 (dry season).
@@ -33,15 +35,16 @@ Final map layout exported from ArcGIS Pro; classified raster exported as GeoTIFF
 ## Results
 Spatial pattern: Forest dominates the northern half of the LGA, while Developed Area is concentrated in the south around Ife town. Cultivated Area is scattered through the transition zone between them. Water Bodies appear as small patches, and Bare Land is barely visible on the map.
 
-Area per class: **[fill in, see note below]**
+| Class | Area (ha) | % of LGA |
+|---|---|---|
+| Water Bodies | 1,342.32 | 9.4 |
+| Developed Area | 4,113.64 | 28.7 |
+| Bare Land | 611.60 | 4.3 |
+| Forest | 4,966.88 | 34.7 |
+| Cultivated Area | 3,276.90 | 22.9 |
+| **Total** | **14,311.34** | **100** |
 
-| Class | Pixels | Area (ha) | % of LGA |
-|---|---|---|---|
-| Water Bodies | | | |
-| Developed Area | | | |
-| Bare Land | | | |
-| Forest | | | |
-| Cultivated Area | | | |
-| **Total** | | | 100 |
-
+Forest is the largest class and dominates the north-west. Developed Area is concentrated in the south, and Cultivated Area is spread through the central and eastern parts.
 ## Limitations
+- Water Bodies (9.4%) is likely overestimated: many scattered pixels among vegetation appear as water, and only one training polygon was used for this class.
+- Bare Land has not been validated and may be confused with Developed Area.
